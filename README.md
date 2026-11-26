@@ -8,10 +8,9 @@ This repo essentially boils down to a single formula I derived back then. It can
 
 
 
-!\[Root Transformation \& Sightline Geometry](complex-example.gif)
+<img src="complex-example.gif" width="100%">
 
 
 
-!\[Solar System Orbit Scale](solar-system.gif)
-
+<img src="solar-system.gif" width="100%">
 
